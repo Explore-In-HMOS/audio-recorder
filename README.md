@@ -1,4 +1,4 @@
-> **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS-Wearable Index](https://github.com/Explore-In-HMOS-Wearable/hmos-index).
+> **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS Index](https://github.com/Explore-In-HMOS/hmos-index).
 
 # Audio Recorder For Smart Wearables
 
@@ -83,4 +83,4 @@ Recordings are stored uncompressed in the application sandbox, which consumes ro
 
 # License
 
-Audio Recorder For Smart Wearables is distributed under the terms of the MIT License. See the [LICENSE](https://github.com/Explore-In-HMOS-Wearable/wear-rec/blob/main/LICENSE) for more information.
+Audio Recorder For Smart Wearables is distributed under the terms of the MIT License. See the [LICENSE](https://github.com/Explore-In-HMOS/wear-rec/blob/main/LICENSE) for more information.
